@@ -4,6 +4,7 @@ This is designed to reduce the total amount of storage required to store each bi
 
 Let's first examine an example bitshare event.
 
+```json
 {
    "owner" : "<the public key of the owner / customer of the event>",
    "organization" : "<the public key of the organization who owns the bitshares>",
@@ -19,5 +20,6 @@ Let's first examine an example bitshare event.
    }
 
 }
+```
 
 The payload is typically encrypted with the private key of the verifier to prove the verification entity did indeed verify the transaction. 
