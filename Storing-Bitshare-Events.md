@@ -10,13 +10,13 @@ Let's first examine an example bitshare event.
    "organization" : "<the public key of the organization who owns the bitshares>",
    "verifier" : "<the public key of the third party verifier who verified the event",
    "verifier DNS" : "<the DNS name of the verification organization>"
-   "type" : <a code to signify the event type>"
+   "type" : "<a code to signify the event type>"
    "payload" : {
                   "bitshares" : "<the number of bitshares exchanged for the event>",
                   "description": "<description of the event>",
                   "currency" : "<the currency type i.e USD, EUR, bitcoins>",
                   "amount" : "<the amount of currency>",
-                  "transaction" : "<a pointer to the transaction i.e. transaction id, blockchain hash etc"
+                  "transaction" : "<a pointer to the transaction i.e. transaction id, blockchain hash etc>"
    }
 
 }
