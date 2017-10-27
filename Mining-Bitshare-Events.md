@@ -4,10 +4,25 @@ Each peer in the network can then validate the solution and if valid, update the
 
 Firstly lets look at a given entry in the bitshare block chain.
 
-'''json
-
+```json
 {
-}
+   "previous_transaction" : "<the hash of the previous transaction>",
+   "bitshare_event_key" : "<a hash of the corresponding bitshare event, forms a DHT key>",
+   "bitshare_ledger_key" : "<a hash of the updated bitshare ledger, forms a DHT key>"
 
-'''
+}
+```
+
+The "previous_transaction" is just a hash of the entire json block. The "bitshare_ledger_key" allows the ledger to be distributed amount a subset of peers as apposed to storing the entire snapshot of ledger. A copy of the ledger after the bitshare event has been mined would look as follows.
+
+```json
+{
+   "account_x" : "<the bitshare amount of user x>",
+   "account_y" : "<the bitshare amount of user y>",
+   "account_miner" : "<the updated bitshare amount for the chosen miner - chosen by the network>",
+
+}
+```
+
+The updated miner bitshare ownership can be verified by the network to be the correct amount by looking at the previous ledger entry.
 
