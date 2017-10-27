@@ -6,6 +6,9 @@ Let's first examine an example bitshare event.
 
 ```json
 {
+   "owner_public_key" : "<the public key of the owner / customer of the event>",
+   "organization_public_key" : "<the public key of the organization who owns the bitshares>",
+   "verifier_public_key" : "<the public key of the third party verifier who verified the event>",
    "owner DNS" : "<the DNS name of the owner>",
    "organization DNS" : "<the DNS name of the organization",
    "verifier DNS" : "<the DNS name of the verification organization>",
@@ -15,9 +18,9 @@ Let's first examine an example bitshare event.
    "verifier_hash" : "<the hash of the payload signed with the verifier's private key",
    "transaction" : "<this is a pointer to the transaction on the block chain to prevent double spending>",
    "payload" : {
-                  "owner" : "<the public key of the owner / customer of the event>",
-                  "organization" : "<the public key of the organization who owns the bitshares>",
-                  "verifier" : "<the public key of the third party verifier who verified the event>",
+                  "owner_account_id" : "<the account_id of the owner / customer of the event>",
+                  "organization_account_id" : "<the account_id of the organization who owns the bitshares>",
+                  "verifier_account_id" : "<the account_id of the third party verifier who verified the event>",
                   "bitshares" : "<the number of bitshares exchanged for the event>",
                   "description": "<description of the event>",
                   "currency" : "<the currency type i.e USD, EUR, bitcoins>",
