@@ -1,0 +1,1 @@
+An individual peer can choose to act as a miner for a particular organization in exchange for bitshare in that organization using the standard cryptographic hashing protocol. 
