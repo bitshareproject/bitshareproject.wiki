@@ -1,1 +1,1 @@
-Every time a customer interacts with a merchant possibly through a third party verifier, a bitshare event needs to be distributed on the network. This is done by creating.
+Every time a customer interacts with a merchant possibly through a third party verifier, a bitshare event needs to be distributed on the network. This is done by creating three separate copies of the event each of which has been signed by the public key of the merchant, the customer and a possible third party verifier like a payment processing system.
