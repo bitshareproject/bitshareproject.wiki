@@ -1,0 +1,1 @@
+Bitshare mining differs from that specified in the bitcoin protocol 
