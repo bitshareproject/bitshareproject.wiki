@@ -1,0 +1,1 @@
+The transfer of bitshare between two accounts is handled using the same mechanism specified in the bitcoin protocol. There are no differences in the approach, hence it is not discussed further here.
