@@ -1,1 +1,63 @@
 Every time a customer interacts with a merchant possibly through a third party verifier, a bitshare event needs to be distributed on the network. This is done by creating three separate copies of the event each of which has been signed by the public key of the merchant, the customer and a possible third party verifier like a payment processing system.
+
+The bitshare event in this case would look have one of the following three structures.
+
+```json
+{
+   "owner" : "<the public key of the owner / customer of the event>",
+   "owner DNS" : "<the DNS name of the owner>",
+   "organization" : "<the public key of the organization who owns the bitshares>",
+   "organization DNS" : "<the DNS name of the organization",
+   "verifier" : "<the public key of the third party verifier who verified the event",
+   "verifier DNS" : "<the DNS name of the verification organization>",
+   "type" : "<a code to signify the event type>",
+   "owner_hash" : "<the hash of the payload signed with the owner's private key>",
+   "payload" : {
+                  "bitshares" : "<the number of bitshares exchanged for the event>",
+                  "description": "<description of the event>",
+                  "currency" : "<the currency type i.e USD, EUR, bitcoins>",
+                  "amount" : "<the amount of currency>",
+   }
+
+}
+```
+
+```json
+{
+   "owner" : "<the public key of the owner / customer of the event>",
+   "owner DNS" : "<the DNS name of the owner>",
+   "organization" : "<the public key of the organization who owns the bitshares>",
+   "organization DNS" : "<the DNS name of the organization",
+   "verifier" : "<the public key of the third party verifier who verified the event",
+   "verifier DNS" : "<the DNS name of the verification organization>",
+   "type" : "<a code to signify the event type>",
+   "organization_hash" : "<the hash of the payload signed with the organization's private key>",
+   "payload" : {
+                  "bitshares" : "<the number of bitshares exchanged for the event>",
+                  "description": "<description of the event>",
+                  "currency" : "<the currency type i.e USD, EUR, bitcoins>",
+                  "amount" : "<the amount of currency>",
+   }
+
+}
+```
+
+```json
+{
+   "owner" : "<the public key of the owner / customer of the event>",
+   "owner DNS" : "<the DNS name of the owner>",
+   "organization" : "<the public key of the organization who owns the bitshares>",
+   "organization DNS" : "<the DNS name of the organization",
+   "verifier" : "<the public key of the third party verifier who verified the event",
+   "verifier DNS" : "<the DNS name of the verification organization>",
+   "type" : "<a code to signify the event type>",
+   "verifier_hash" : "<the hash of the payload signed with the verifier's private key",
+   "payload" : {
+                  "bitshares" : "<the number of bitshares exchanged for the event>",
+                  "description": "<description of the event>",
+                  "currency" : "<the currency type i.e USD, EUR, bitcoins>",
+                  "amount" : "<the amount of currency>",
+   }
+
+}
+```
