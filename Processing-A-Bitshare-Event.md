@@ -4,7 +4,7 @@ The bitshare event in this case would look have one of the following three struc
 
 ```json
 {
-   "owner" : "<the public key of the owner / customer of the event>",
+   "owner_public_key" : "<the public key of the owner / customer of the event>",
    "owner DNS" : "<the DNS name of the owner's account>",
    "owner_hash" : "<the hash of the payload signed with the owner's private key>",
    "payload" : {
@@ -23,7 +23,7 @@ The bitshare event in this case would look have one of the following three struc
 
 ```json
 {
-   "organization" : "<the public key of the organization who owns the bitshares>",
+   "organization_public_key" : "<the public key of the organization who owns the bitshares>",
    "organization DNS" : "<the DNS name of the organization",
    "organization_hash" : "<the hash of the payload signed with the organization's private key>",
    "payload" : {
@@ -42,7 +42,7 @@ The bitshare event in this case would look have one of the following three struc
 
 ```json
 {
-   "verifier" : "<the public key of the third party verifier who verified the event",
+   "verifier_public_key" : "<the public key of the third party verifier who verified the event",
    "verifier DNS" : "<the DNS name of the verification organization>",
    "verifier_hash" : "<the hash of the payload signed with the verifier's private key",
    "payload" : {
