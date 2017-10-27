@@ -5,14 +5,13 @@ The bitshare event in this case would look have one of the following three struc
 ```json
 {
    "owner" : "<the public key of the owner / customer of the event>",
-   "owner DNS" : "<the DNS name of the owner>",
-   "organization" : "<the public key of the organization who owns the bitshares>",
-   "organization DNS" : "<the DNS name of the organization",
-   "verifier" : "<the public key of the third party verifier who verified the event",
-   "verifier DNS" : "<the DNS name of the verification organization>",
-   "type" : "<a code to signify the event type>",
+   "owner DNS" : "<the DNS name of the owner's account>",
    "owner_hash" : "<the hash of the payload signed with the owner's private key>",
    "payload" : {
+                  "owner_account_id" : "<the account_id of the owner / customer of the event>",
+                  "organization_account_id" : "<the account_id of the organization who owns the bitshares>",
+                  "verifier_account_id" : "<the account_id of the third party verifier who verified the event>",
+                  "type" : "<a code to signify the event type>",
                   "bitshares" : "<the number of bitshares exchanged for the event>",
                   "description": "<description of the event>",
                   "currency" : "<the currency type i.e USD, EUR, bitcoins>",
@@ -24,15 +23,14 @@ The bitshare event in this case would look have one of the following three struc
 
 ```json
 {
-   "owner" : "<the public key of the owner / customer of the event>",
-   "owner DNS" : "<the DNS name of the owner>",
    "organization" : "<the public key of the organization who owns the bitshares>",
    "organization DNS" : "<the DNS name of the organization",
-   "verifier" : "<the public key of the third party verifier who verified the event",
-   "verifier DNS" : "<the DNS name of the verification organization>",
-   "type" : "<a code to signify the event type>",
    "organization_hash" : "<the hash of the payload signed with the organization's private key>",
    "payload" : {
+                  "owner_account_id" : "<the account_id of the owner / customer of the event>",
+                  "organization_account_id" : "<the account_id of the organization who owns the bitshares>",
+                  "verifier_account_id" : "<the account_id of the third party verifier who verified the event>",
+                  "type" : "<a code to signify the event type>",
                   "bitshares" : "<the number of bitshares exchanged for the event>",
                   "description": "<description of the event>",
                   "currency" : "<the currency type i.e USD, EUR, bitcoins>",
@@ -44,15 +42,14 @@ The bitshare event in this case would look have one of the following three struc
 
 ```json
 {
-   "owner" : "<the public key of the owner / customer of the event>",
-   "owner DNS" : "<the DNS name of the owner>",
-   "organization" : "<the public key of the organization who owns the bitshares>",
-   "organization DNS" : "<the DNS name of the organization",
    "verifier" : "<the public key of the third party verifier who verified the event",
    "verifier DNS" : "<the DNS name of the verification organization>",
-   "type" : "<a code to signify the event type>",
    "verifier_hash" : "<the hash of the payload signed with the verifier's private key",
    "payload" : {
+                  "owner_account_id" : "<the account_id of the owner / customer of the event>",
+                  "organization_account_id" : "<the account_id of the organization who owns the bitshares>",
+                  "verifier_account_id" : "<the account_id of the third party verifier who verified the event>",
+                  "type" : "<a code to signify the event type>",
                   "bitshares" : "<the number of bitshares exchanged for the event>",
                   "description": "<description of the event>",
                   "currency" : "<the currency type i.e USD, EUR, bitcoins>",
