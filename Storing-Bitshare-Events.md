@@ -1,8 +1,3 @@
-Welcome to the bitshareproject wiki!
+All bitshare events are stored in a DHT, where the key is just a has of the bitshare block. The key to the bitshare block is stored on the bitshare block chain, which is a separate block chain for every type of bitshare relating to a company. Unlike the blockchain which must be maintained by every node in the network. The bitshare block is only stored on a subset of peers in the network. 
 
-
-Bitshare is an extension of the bitcoin protocol. Its main purpose is to facilitate the exchange of equity or part ownership in a public company in relation to the purchase of products or services from a listed company. The bitshare can be traded on an exchange like other regular equities. Bitshares unlike conventional shares are designed more for early stage companies trying to compete against established businesses with a significant financial advantage. 
- 
-Bitshare allows companies to  compete by offering equity or part ownership in their company to potential customers in exchange for the purchase of products or services. All transactions made in relation to the purchase of products or services are broadcast on a P2P network.  Generally the value of the bitshare is correlated with sales, so the bitshare of a company making more sales will become more valuable over time.
- 
-Such a model creates a financial incentive for consumers to purchase products and services from early stage companies as opposed to established ones as they have a higher expected payoff from the capital gain achieved from the bitshare offered by a growing company. Early stage companies can also offer a higher equity stake to new customers as there a fewer customers to share the equity. 
+This is designed to reduce the total amount of storage required to store each bitshare event, making it more scalable than would otherwise be the case if every node had to store the bitshare block. 
