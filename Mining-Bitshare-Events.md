@@ -16,12 +16,12 @@ Firstly lets look at a given entry in the bitshare block chain.
 The "previous_transaction" is just a hash of the entire json block. The "bitshare_ledger_key" allows the ledger to be distributed amount a subset of peers as apposed to storing the entire snapshot of ledger. A copy of the ledger after the bitshare event has been mined would look as follows.
 
 ```json
-{
+"ledger" : [
    "account_x" : "<the bitshare amount of user x>",
    "account_y" : "<the bitshare amount of user y>",
    "account_miner" : "<the updated bitshare amount for the chosen miner - chosen by the network>",
 
-}
+]
 ```
 
 The updated miner bitshare ownership can be verified by the network to be the correct amount by looking at the previous ledger entry.
