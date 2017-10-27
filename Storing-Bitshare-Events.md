@@ -6,27 +6,28 @@ Let's first examine an example bitshare event.
 
 ```json
 {
-   "owner" : "<the public key of the owner / customer of the event>",
    "owner DNS" : "<the DNS name of the owner>",
-   "organization" : "<the public key of the organization who owns the bitshares>",
    "organization DNS" : "<the DNS name of the organization",
-   "verifier" : "<the public key of the third party verifier who verified the event",
    "verifier DNS" : "<the DNS name of the verification organization>",
    "type" : "<a code to signify the event type>",
    "owner_hash" : "<the hash of the payload signed with the owner's private key>",
    "organization_hash" : "<the hash of the payload signed with the organization's private key>",
    "verifier_hash" : "<the hash of the payload signed with the verifier's private key",
-   "transaction" : "<this is a pointer to the transaction on the blockchain to prevent double spending>",
+   "transaction" : "<this is a pointer to the transaction on the block chain to prevent double spending>",
    "payload" : {
+                  "owner" : "<the public key of the owner / customer of the event>",
+                  "organization" : "<the public key of the organization who owns the bitshares>",
+                  "verifier" : "<the public key of the third party verifier who verified the event",
                   "bitshares" : "<the number of bitshares exchanged for the event>",
                   "description": "<description of the event>",
                   "currency" : "<the currency type i.e USD, EUR, bitcoins>",
                   "amount" : "<the amount of currency>",
+                  "crypto_transaction" : "<a pointer to the transaction on the block chain for the cryptocurrency used"
    }
 
 }
 ```
 
-In the case of a cryptographic transaction, there is no verifier present in which case this field can be disregarded. To validate the bitshare event, the owner_hash,  organization_hash and verifier_hash must match when decrypted with each respective public key. Also most important is the transaction which allows the bitshare event to be uniquely identified in time on the bitshare block chain to avoid double spending. The transaction on the block chain should have an equivalent pointer to this bitshare event, creating a isolated closed loop.
+In the case of a cryptographic transaction, there is no verifier present in which case this field can be disregarded. The bitshare hash is a hash of the payload signed by the private key of each respective party. To validate the bitshare event, the owner_hash,  organization_hash and verifier_hash must match when decrypted with each respective public key. Also most important is the transaction which allows the bitshare event to be uniquely identified in time on the bitshare block chain to avoid double spending. The transaction on the block chain should have an equivalent pointer to this bitshare event, creating a isolated closed loop.
 
 A bitshare block is just a collection of bitshare events that have been collected by a miner who first finds the cryptographic hash solution. Once this occurs. the bitshare block chain is updated and the a bitshare block is inserted into a DHT.
