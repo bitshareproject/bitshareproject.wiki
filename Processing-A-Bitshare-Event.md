@@ -62,4 +62,4 @@ The bitshare event in this case would look have one of the following three struc
 }
 ```
 
-Essentially each bitshare event has been signed with the private key of each respective party and stored as the hash before being broadcast. If an bitshare event does not have a verifier this field is left blank and not verified by the miners. Each of these bitshare events are then cached at each of the respective miners and combined into a single bitshare event by the winning miner. 
+Essentially the payload of each bitshare event has been signed with the private key of each respective party and stored as the hash before being broadcast. If an bitshare event does not have a verifier this field is left blank and not verified by the miners. Each of these bitshare events are then cached at each of the respective miners and combined into a single bitshare event by the winning miner. 
