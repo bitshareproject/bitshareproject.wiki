@@ -1,0 +1,1 @@
+Every time a customer interacts with a merchant possibly through a third party verifier, a bitshare event needs to be distributed on the network. This is done by creating.
