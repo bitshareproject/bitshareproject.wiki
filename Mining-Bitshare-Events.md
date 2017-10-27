@@ -8,7 +8,9 @@ Firstly lets look at a given entry in the bitshare block chain.
 {
    "previous_transaction" : "<the hash of the previous transaction>",
    "bitshare_event_key" : "<a hash of the corresponding bitshare event, forms a DHT key>",
-   "bitshare_ledger_key" : "<a hash of the updated bitshare ledger, forms a DHT key>"
+   "bitshare_ledger_key" : "<a hash of the updated bitshare ledger, forms a DHT key>",
+   "miner_account_id" : "<the id of the miner that supplied the cryptographic solution",
+   "cryptographic_solution" : "<the given cryptographic solution>"
 
 }
 ```
@@ -17,9 +19,9 @@ The "previous_transaction" is just a hash of the entire json block. The "bitshar
 
 ```json
 "ledger" : [
-   "account_x" : "<the bitshare amount of user x>",
-   "account_y" : "<the bitshare amount of user y>",
-   "account_miner" : "<the updated bitshare amount for the chosen miner - chosen by the network>",
+   {"account_x" : "<the bitshare amount of user x>"},
+   {"account_y" : "<the bitshare amount of user y>"},
+   {"account_miner" : "<the updated bitshare amount for the chosen miner - chosen by the network>"}
 
 ]
 ```
