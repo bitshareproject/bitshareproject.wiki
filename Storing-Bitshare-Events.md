@@ -16,13 +16,12 @@ Let's first examine an example bitshare event.
    "owner_hash" : "<the hash of the payload signed with the owner's private key>",
    "organization_hash" : "<the hash of the payload signed with the organization's private key>",
    "verifier_hash" : "<the hash of the payload signed with the verifier's private key",
-   "transaction" : "<this is a pointer to the transaction on the blockchain to prevent double spending>"
+   "transaction" : "<this is a pointer to the transaction on the blockchain to prevent double spending>",
    "payload" : {
                   "bitshares" : "<the number of bitshares exchanged for the event>",
                   "description": "<description of the event>",
                   "currency" : "<the currency type i.e USD, EUR, bitcoins>",
                   "amount" : "<the amount of currency>",
-                  "transaction" : "<a pointer to the transaction i.e. transaction id, blockchain hash etc>"
    }
 
 }
